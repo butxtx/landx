@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>77CK — Skill-Based Card Game</title>
+<meta name="description" content="77CK — শুফল, প্লে, উইন পয়েন্টস। একটি স্কিল-বেজড কার্ড গেম অ্যাপ।" />
+
+<link rel="preconnect" href="https://api.fontshare.com" />
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=general-sans@400,500,600,700&display=swap" />
+
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="grain"></div>
+
+<!-- ============ TOPBAR (fixed) ============ -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand" id="topbarBrand"></div>
+    <a class="btn btn--ghost" id="topbarRegister" href="#">Register</a>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-suits" aria-hidden="true">
+    <span class="suit s1">♠</span>
+    <span class="suit s2">♦</span>
+    <span class="suit s3">♣</span>
+    <span class="suit s4">♥</span>
+    <span class="suit s5">♠</span>
+    <span class="suit s6">♦</span>
+  </div>
+
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow" id="eyebrow"></p>
+      <h1 class="logo-hero" id="heroLogo"></h1>
+      <p class="tagline" id="tagline"></p>
+      <p class="subtagline" id="subTagline"></p>
+
+      <div class="hero-actions">
+        <div class="bonus-chip" id="bonusChip"></div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <!-- 3D card-stack: front card full, others peek behind -->
+      <div class="card-stack" id="cardStack"></div>
+    </div>
+  </div>
+
+  <div class="scroll-cue" aria-hidden="true"><span></span></div>
+</section>
+
+<!-- ============ WINNER TICKER — scrolling strip ============ -->
+<div class="winner-ticker-wrap" id="winnerTickerWrap">
+  <div class="winner-ticker" id="winnerTicker"></div>
+</div>
+
+<!-- ============ GAMES — infinite marquee ============ -->
+<section class="section games">
+  <div class="section-head reveal">
+    <p class="section-eyebrow" id="gamesEyebrow"></p>
+    <h2 id="gamesTitle"></h2>
+  </div>
+
+  <div class="marquee-wrap reveal">
+    <div class="marquee-row marquee-left" id="marqueeRow1"></div>
+    <div class="marquee-row marquee-right" id="marqueeRow2"></div>
+  </div>
+</section>
+
+<!-- ============ WHY / STATS ============ -->
+<section class="section why">
+  <div class="section-head reveal">
+    <p class="section-eyebrow" id="whyEyebrow"></p>
+    <h2 id="whyTitle"></h2>
+  </div>
+  <div class="stats-grid" id="statsGrid"></div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand" id="footerBrand"></div>
+    <div class="footer-social" id="footerSocial"></div>
+  </div>
+  <p class="footer-note" id="footerNote"></p>
+</footer>
+
+<!-- ============ BOTTOM STICKY BAR (fixed) ============ -->
+<div class="bottom-bar">
+  <a class="btn btn--primary btn--bar" id="bottomDownload" href="#">
+    <span class="btn-shine"></span>
+    <span class="btn-icon">⬇</span>
+    <span id="bottomDownloadLabel">Download App</span>
+  </a>
+  <p class="bottom-bonus" id="bottomBonus"></p>
+</div>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
